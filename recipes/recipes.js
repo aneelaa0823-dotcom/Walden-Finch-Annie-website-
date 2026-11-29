@@ -1,5 +1,99 @@
 var SEED=[
  {
+  "id": "r1795923329451",
+  "title": "Three-Bean Chili Bowls with Chocolate & Plantain Chips",
+  "servings": 4,
+  "tags": [
+   "vegetarian",
+   "gluten free",
+   "dinner",
+   "freezer friendly"
+  ],
+  "img": "img/three-bean-chili-bowls.jpg",
+  "ing": [
+   {
+    "q": 3,
+    "t": "tbsp oil (any kind)"
+   },
+   {
+    "q": 1,
+    "t": "medium yellow onion, chopped"
+   },
+   {
+    "q": 1,
+    "t": "garlic clove, minced"
+   },
+   {
+    "q": null,
+    "t": "Kosher salt and black pepper, to taste"
+   },
+   {
+    "q": null,
+    "t": "Dash of red pepper flakes, or to taste"
+   },
+   {
+    "q": 1,
+    "t": "tbsp tomato paste"
+   },
+   {
+    "q": 15,
+    "t": "oz can kidney beans, rinsed and drained (or 1 1/2 cups cooked)"
+   },
+   {
+    "q": 15,
+    "t": "oz can pinto beans, rinsed and drained (or 1 1/2 cups cooked)"
+   },
+   {
+    "q": 15,
+    "t": "oz can black beans, rinsed and drained (or 1 1/2 cups cooked)"
+   },
+   {
+    "q": 0.25,
+    "t": "cup chili powder (or 2 tsp adobo sauce from canned chipotles, for a spicier version)"
+   },
+   {
+    "q": 28,
+    "t": "oz can diced tomatoes, with juice"
+   },
+   {
+    "q": 1,
+    "t": "oz dark chocolate, roughly chopped"
+   },
+   {
+    "q": 2,
+    "t": "tsp dried oregano"
+   },
+   {
+    "q": 1,
+    "t": "dried bay leaf"
+   },
+   {
+    "q": null,
+    "t": "Dash of ground cinnamon"
+   },
+   {
+    "q": null,
+    "t": "To serve: plantain chips, pickled onions, avocado, sour cream, shredded cheddar, hot sauce, chopped cilantro"
+   }
+  ],
+  "steps": [
+   "Heat the oil in a medium pot over medium-low heat. Add the onion, garlic, salt, pepper and red pepper flakes and cook, stirring now and then, until the onion is translucent, about 4 minutes.",
+   "Stir in the tomato paste and cook 1 minute more, until it darkens slightly.",
+   "Add the beans and chili powder, turn the heat to medium-high, and cook until the spices sizzle, about 3 minutes.",
+   "Add the tomatoes, chocolate, oregano, bay leaf and cinnamon and bring to a boil.",
+   "Lower the heat and simmer, stirring now and then, until the flavors deepen, about 30 minutes. Remove the bay leaf.",
+   "Serve in bowls with plantain chips and your toppings. Skip the sour cream and cheddar to make it vegan."
+  ],
+  "nut": {
+   "cal": "",
+   "pro": "",
+   "carb": "",
+   "fat": ""
+  },
+  "storage": "",
+  "ts": 1795923329451
+ },
+ {
   "id": "r1795923140078",
   "title": "Zucchini Pizza",
   "servings": 4,

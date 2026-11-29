@@ -1,5 +1,98 @@
 var SEED=[
  {
+  "id": "r1795923542364",
+  "title": "Wheat Berries with Crispy Tofu, Grapes, Arugula & Feta",
+  "servings": 4,
+  "tags": [
+   "vegetarian",
+   "lunch",
+   "meal prep"
+  ],
+  "img": "img/wheat-berries-crispy-tofu-grapes.jpg",
+  "ing": [
+   {
+    "q": 1,
+    "t": "tbsp honey (vinaigrette)"
+   },
+   {
+    "q": 0.25,
+    "t": "cup white balsamic vinegar (vinaigrette)"
+   },
+   {
+    "q": 0.25,
+    "t": "tsp ground ginger, or 1 tsp grated fresh ginger (vinaigrette)"
+   },
+   {
+    "q": null,
+    "t": "Kosher salt and black pepper, to taste"
+   },
+   {
+    "q": 0.33,
+    "t": "cup extra virgin olive oil (vinaigrette)"
+   },
+   {
+    "q": 1,
+    "t": "cup uncooked wheat berries"
+   },
+   {
+    "q": 14,
+    "t": "oz block extra-firm tofu, pressed, drained and cut into 1/2-inch cubes"
+   },
+   {
+    "q": 3,
+    "t": "tbsp extra virgin olive oil"
+   },
+   {
+    "q": 2,
+    "t": "tbsp soy sauce"
+   },
+   {
+    "q": 1,
+    "t": "tbsp cornstarch"
+   },
+   {
+    "q": 3,
+    "t": "cups arugula"
+   },
+   {
+    "q": 1,
+    "t": "cup crumbled feta"
+   },
+   {
+    "q": 1,
+    "t": "cup halved red seedless grapes"
+   },
+   {
+    "q": 1,
+    "t": "medium carrot, shaved into ribbons with a peeler"
+   },
+   {
+    "q": 1,
+    "t": "bunch scallions, white and light green parts, minced (about 2/3 cup)"
+   },
+   {
+    "q": 0.25,
+    "t": "cup shelled pistachios (cayenne-spiced are great)"
+   }
+  ],
+  "steps": [
+   "Make the vinaigrette: shake or whisk the honey, vinegar, ginger, salt and pepper in a jar, then add the olive oil and shake until creamy. (No white balsamic? Use white wine vinegar with a splash of regular balsamic.)",
+   "Heat the oven to 425°F and line a sheet pan with parchment.",
+   "Cover the wheat berries with 2 inches of water in a medium pot, add salt, and simmer, stirring every 6 to 8 minutes, until tender, 30 minutes to 1 hour. Start checking at 30 minutes. Drain, rinse with cold water, drain again, and put in a large bowl.",
+   "Meanwhile, toss the tofu with the olive oil, soy sauce and cornstarch. Bake until golden and crispy at the edges, about 20 minutes, then let cool.",
+   "Add the tofu to the wheat berries, then toss in the arugula, feta, grapes, carrot, scallions, pistachios and vinaigrette. Serve.",
+   "Variations: toss in cooked chicken, or skip the feta and use an all-purpose vinaigrette to make it vegan."
+  ],
+  "nut": {
+   "cal": "",
+   "pro": "",
+   "carb": "",
+   "fat": ""
+  },
+  "storage": "Vinaigrette keeps in the fridge up to 2 weeks",
+  "ts": 1795923542364
+ },
+ {
   "id": "r1795923503582",
   "title": "Sweet-Hot Chili Glaze",
   "servings": 1,

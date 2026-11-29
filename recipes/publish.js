@@ -16,7 +16,9 @@ function pull(){return fetch("/api/recipes?t="+Date.now(),{cache:"no-store"}).th
 if(!d||!Array.isArray(d.R)){if(owner)schedulePub();return}
 if(owner){var m=merge(S,{R:d.R,rt:d.rt||{},del:d.del||{},seen:[],plan:S.plan.slice(),shop:Object.assign({},S.shop),ps:Object.assign({},S.ps),ss:Object.assign({},S.ss)});
 if(canon(m)!==canon(S))apply(m);else if(JSON.stringify(S.R)!==JSON.stringify(d.R))schedulePub();return}
-var ids={};d.R.forEach(function(r){ids[r.id]=1});
+var R=d.R.slice(),del=d.del||{},at={};R.forEach(function(r,i){at[r.id]=i});
+SEED.forEach(function(r){if(del[r.id])return;var i=at[r.id];if(i===undefined){R.push(JSON.parse(JSON.stringify(r)));return}if(r.rev&&R[i].rev!==r.rev)R[i]=JSON.parse(JSON.stringify(r))});
+d={R:R,rt:d.rt,del:del};var ids={};d.R.forEach(function(r){ids[r.id]=1});
 if(JSON.stringify(S.R)===JSON.stringify(d.R))return;
 S.R=d.R;S.plan=S.plan.filter(function(id){return ids[id]});snap=take();save0();if(view!=="new"&&view!=="edit")draw()}).catch(function(){})}
 function ownerLogin(){var i=document.getElementById("opw"),k=i.value,m=document.getElementById("omsg");if(!k){i.focus();return}m.textContent="Checking…";

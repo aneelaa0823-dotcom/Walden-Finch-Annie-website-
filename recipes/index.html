@@ -65,7 +65,7 @@ ul.ing input{width:auto}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 body.visitor [onclick*="go('new')"],body.visitor [onclick*='go("edit"'],body.visitor [onclick="del()"],body.visitor [onclick*="impf"],body.visitor [onclick*="exportRecipes"],body.visitor [onclick*='go("sync")'],body.visitor .owner-note{display:none!important}
 </style></head><body><main id="app"></main>
-<script src="recipes.js"></script>
+<script src="recipes.js?v=2"></script>
 <script>
 var KEY="recipe-box-v2",S={R:[],plan:[]},view="list",cur=null,scale=1,q="",tg="",checked={},shop={},img="";
 function parse(s){var m=s.trim().match(/^(\d+\s+\d+\/\d+|\d+\/\d+|\d*\.?\d+)\s*(.*)$/);if(!m)return{q:null,t:s.trim()};var v=m[1],n;if(v.indexOf("/")>-1){var p=v.split(/\s+/),f=p[p.length-1].split("/");n=(p.length>1?+p[0]:0)+f[0]/f[1]}else n=+v;return{q:n,t:m[2]}}
@@ -169,4 +169,4 @@ box.innerHTML=m.map(function(t){return'<button type="button" class="sg" onmoused
 function hideSug(f){var b=document.getElementById("tsug");if(b&&(f===1||!(document.activeElement&&document.activeElement.id==="g")))b.innerHTML=""}
 function pickTag(t){var e=document.getElementById("g"),p=e.value.split(",");p.pop();p=p.map(function(x){return x.trim()}).filter(Boolean);p.push(t);e.value=p.join(", ")+", ";e.focus();sd();sugg()}
 load();S.shop=S.shop||{};shop=S.shop;draw();restore();
-</script><script src="sync.js?v=6"></script><script src="publish.js?v=1"></script></body></html>
+</script><script src="sync.js?v=6"></script><script src="publish.js?v=2"></script></body></html>

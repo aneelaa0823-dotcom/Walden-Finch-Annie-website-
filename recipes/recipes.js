@@ -1,5 +1,82 @@
 var SEED=[
  {
+  "id": "r1795923140078",
+  "title": "Zucchini Pizza",
+  "servings": 4,
+  "tags": [
+   "vegetarian",
+   "dinner"
+  ],
+  "img": "",
+  "ing": [
+   {
+    "q": 4,
+    "t": "to 5 cups shredded zucchini (from 2 medium), pressed or wrung dry in a kitchen towel"
+   },
+   {
+    "q": 0.33,
+    "t": "cup extra virgin olive oil, plus more for the pan and drizzling"
+   },
+   {
+    "q": 2,
+    "t": "small garlic cloves, pressed or finely minced"
+   },
+   {
+    "q": null,
+    "t": "Leaves from 3 fresh thyme sprigs"
+   },
+   {
+    "q": null,
+    "t": "Pinch of red pepper flakes"
+   },
+   {
+    "q": null,
+    "t": "Kosher salt and black pepper, to taste"
+   },
+   {
+    "q": 16,
+    "t": "oz pizza dough (store-bought or half a batch of Easy Homemade Pizza Dough), at room temperature 30 minutes to 3 hours"
+   },
+   {
+    "q": 6,
+    "t": "oz fresh mozzarella, torn into small pieces"
+   },
+   {
+    "q": 0.33,
+    "t": "cup freshly grated Parmesan"
+   },
+   {
+    "q": 2,
+    "t": "tbsp torn fresh mint leaves (8 to 10 leaves), for serving"
+   },
+   {
+    "q": 3,
+    "t": "oz fresh ricotta (about 1/3 cup), for serving"
+   },
+   {
+    "q": null,
+    "t": "Sea salt, for serving"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 475°F.",
+   "In a large bowl, toss the zucchini with the olive oil, garlic, thyme, red pepper flakes, salt and pepper. Squeeze out as much liquid as you can from the zucchini beforehand; that's the key.",
+   "Brush an 18 x 13-inch rimmed sheet pan with a thin coat of oil. Press and stretch the dough out toward all four corners, as thin as you can.",
+   "Scatter the mozzarella over the dough, leaving a 1-inch border (it doesn't need to cover everything). Spread the zucchini over it, except the border.",
+   "Brush the edge of the crust with the oil left in the zucchini bowl (add up to 1 tbsp more if needed). Sprinkle the Parmesan over the zucchini.",
+   "Bake 15 to 18 minutes, until the crust is golden and the cheese bubbly. Let cool a little so it slices easily.",
+   "To serve, top with the mint, dollops of ricotta, and more black pepper and sea salt. Add the mint only once the pizza has cooled a bit so it doesn't blacken. It's also great at room temperature."
+  ],
+  "nut": {
+   "cal": "",
+   "pro": "",
+   "carb": "",
+   "fat": ""
+  },
+  "storage": "",
+  "ts": 1795923140078
+ },
+ {
   "id": "r1795922964400",
   "title": "Pizza with Cheddar, Caramelized Onion & Egg",
   "servings": 4,

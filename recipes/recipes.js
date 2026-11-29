@@ -1,5 +1,70 @@
 var SEED=[
  {
+  "id": "r1795923361113",
+  "title": "Eggplant & Tofu with Sweet-Hot Chili Glaze",
+  "servings": 4,
+  "tags": [
+   "vegetarian",
+   "dinner"
+  ],
+  "img": "",
+  "ing": [
+   {
+    "q": 14,
+    "t": "oz block extra-firm tofu, pressed, drained and cubed"
+   },
+   {
+    "q": 0.5,
+    "t": "cup olive oil, divided"
+   },
+   {
+    "q": 2,
+    "t": "tbsp soy sauce"
+   },
+   {
+    "q": 1,
+    "t": "tbsp cornstarch"
+   },
+   {
+    "q": 1,
+    "t": "lb eggplant (Graffiti if you can find it), cubed"
+   },
+   {
+    "q": null,
+    "t": "Kosher salt and black pepper, to taste"
+   },
+   {
+    "q": 0.33,
+    "t": "cup Sweet-Hot Chili Glaze (cookbook p. 210) or teriyaki sauce"
+   },
+   {
+    "q": 4,
+    "t": "cups cooked rice (optional)"
+   },
+   {
+    "q": null,
+    "t": "To serve: chopped scallions, sliced radishes, chopped cilantro, chopped roasted cashews"
+   }
+  ],
+  "steps": [
+   "Heat the oven to 425°F with racks in the upper and middle positions. Line two sheet pans with parchment. Make the glaze while everything roasts.",
+   "In a large bowl, toss the tofu with 1/4 cup oil, the soy sauce and cornstarch. Lift it out with a slotted spoon onto one pan.",
+   "In the same bowl, toss the eggplant with the rest of the oil, salt, pepper and whatever is left from the tofu. Spread on the second pan.",
+   "Roast the tofu on the top rack and the eggplant on the middle rack until the tofu is crispy and golden, 15 to 20 minutes. Move the tofu to a shallow serving bowl.",
+   "Move the eggplant to the top rack and roast until golden, another 10 to 15 minutes, then add it to the tofu.",
+   "Drizzle with 3 tbsp of the glaze and toss gently to coat.",
+   "Serve on its own or over rice, with scallions, radishes, cilantro and cashews. It's a light meal, so rice helps stretch it."
+  ],
+  "nut": {
+   "cal": "",
+   "pro": "",
+   "carb": "",
+   "fat": ""
+  },
+  "storage": "",
+  "ts": 1795923361113
+ },
+ {
   "id": "r1795923329451",
   "title": "Three-Bean Chili Bowls with Chocolate & Plantain Chips",
   "servings": 4,

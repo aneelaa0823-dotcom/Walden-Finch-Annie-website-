@@ -73,7 +73,7 @@ function fmt(n){return String(Math.round(n*100)/100)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function load(){try{var d=JSON.parse(localStorage.getItem(KEY)||localStorage.getItem("recipe-box-v1")||"null");if(Array.isArray(d))S.R=d;else if(d&&d.R)S=d}catch(e){}
 S.R.forEach(function(r){r.tags=r.tags||[]});S.plan=S.plan||[];
-S.seen=S.seen||[];SEED.forEach(function(r){if(S.seen.indexOf(r.id)>-1)return;S.seen.push(r.id);if(!rec(r.id))S.R.push(JSON.parse(JSON.stringify(r)))})}
+S.seen=S.seen||[];SEED.forEach(function(r){if(S.seen.indexOf(r.id)>-1)return;S.seen.push(r.id);if(!rec(r.id))S.R.push(JSON.parse(JSON.stringify(r)))});SEED.forEach(function(r){if(!r.rev)return;var i=S.R.findIndex(function(x){return x.id===r.id});if(i<0||S.R[i].rev===r.rev)return;S.R[i]=JSON.parse(JSON.stringify(r));S.rt=S.rt||{};S.rt[r.id]=Date.now()})}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){if(window.onSaveFull&&window.onSaveFull())return;alert("Couldn’t save. Storage may be full, so try a smaller photo or delete a recipe.")}}
 function rec(id){return S.R.find(function(x){return x.id===id})}
 function go(v,id){view=v;cur=id||null;scale=1;checked={};img="";draw()}

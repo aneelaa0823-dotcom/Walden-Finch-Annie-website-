@@ -1,5 +1,55 @@
 var SEED=[
  {
+  "id": "r1795923503582",
+  "title": "Sweet-Hot Chili Glaze",
+  "servings": 1,
+  "tags": [
+   "vegetarian",
+   "gluten free",
+   "quick"
+  ],
+  "img": "img/sweet-hot-chili-glaze.jpg",
+  "ing": [
+   {
+    "q": 3,
+    "t": "tbsp hot chili sauce, such as Cholula or Pete's"
+   },
+   {
+    "q": 2,
+    "t": "tbsp honey"
+   },
+   {
+    "q": 2,
+    "t": "tbsp packed light brown sugar"
+   },
+   {
+    "q": null,
+    "t": "Kosher salt, to taste"
+   },
+   {
+    "q": 4,
+    "t": "tbsp unsalted butter (1/2 stick), cut into small cubes"
+   },
+   {
+    "q": null,
+    "t": "Black pepper, to taste"
+   }
+  ],
+  "steps": [
+   "Makes about 1/3 cup. In a small saucepan over medium heat, combine the chili sauce, honey, brown sugar and a pinch of salt. Simmer until the sugar has completely dissolved.",
+   "Take the pan off the heat and, while it's hot, whisk in the butter to thicken the sauce. Season with salt and pepper.",
+   "Use on Eggplant & Tofu, baked tofu, charred broccolini, or roasted Brussels sprouts."
+  ],
+  "nut": {
+   "cal": "",
+   "pro": "",
+   "carb": "",
+   "fat": ""
+  },
+  "storage": "Fridge, covered, 5 to 7 days",
+  "ts": 1795923503582
+ },
+ {
   "id": "r1795923361113",
   "title": "Eggplant & Tofu with Sweet-Hot Chili Glaze",
   "servings": 4,
@@ -34,8 +84,20 @@ var SEED=[
     "t": "Kosher salt and black pepper, to taste"
    },
    {
-    "q": 0.33,
-    "t": "cup Sweet-Hot Chili Glaze (cookbook p. 210) or teriyaki sauce"
+    "q": 3,
+    "t": "tbsp hot chili sauce, such as Cholula or Pete's (glaze)"
+   },
+   {
+    "q": 2,
+    "t": "tbsp honey (glaze)"
+   },
+   {
+    "q": 2,
+    "t": "tbsp packed light brown sugar (glaze)"
+   },
+   {
+    "q": 4,
+    "t": "tbsp unsalted butter, cut into small cubes (glaze)"
    },
    {
     "q": 4,
@@ -47,10 +109,11 @@ var SEED=[
    }
   ],
   "steps": [
-   "Heat the oven to 425°F with racks in the upper and middle positions. Line two sheet pans with parchment. Make the glaze while everything roasts.",
+   "Heat the oven to 425°F with racks in the upper and middle positions. Line two sheet pans with parchment.",
    "In a large bowl, toss the tofu with 1/4 cup oil, the soy sauce and cornstarch. Lift it out with a slotted spoon onto one pan.",
    "In the same bowl, toss the eggplant with the rest of the oil, salt, pepper and whatever is left from the tofu. Spread on the second pan.",
    "Roast the tofu on the top rack and the eggplant on the middle rack until the tofu is crispy and golden, 15 to 20 minutes. Move the tofu to a shallow serving bowl.",
+   "While the tofu and eggplant roast, make the glaze: simmer the chili sauce, honey, brown sugar and a pinch of salt in a small saucepan over medium heat until the sugar dissolves. Off the heat, whisk in the butter while hot to thicken. Season with salt and pepper. (Makes about 1/3 cup.)",
    "Move the eggplant to the top rack and roast until golden, another 10 to 15 minutes, then add it to the tofu.",
    "Drizzle with 3 tbsp of the glaze and toss gently to coat.",
    "Serve on its own or over rice, with scallions, radishes, cilantro and cashews. It's a light meal, so rice helps stretch it."
@@ -62,7 +125,8 @@ var SEED=[
    "fat": ""
   },
   "storage": "",
-  "ts": 1795923361113
+  "ts": 1795923361113,
+  "rev": 1
  },
  {
   "id": "r1795923329451",

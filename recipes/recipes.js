@@ -1,5 +1,81 @@
 var SEED=[
  {
+  "id": "r1795922835120",
+  "title": "Easy Homemade Pizza Dough",
+  "servings": 2,
+  "tags": [
+   "vegetarian",
+   "dinner",
+   "freezer friendly"
+  ],
+  "img": "",
+  "ing": [
+   {
+    "q": 1.33,
+    "t": "cups warm water (about 110°F)"
+   },
+   {
+    "q": 1,
+    "t": "tbsp granulated sugar"
+   },
+   {
+    "q": 2.25,
+    "t": "tsp instant yeast (1 packet)"
+   },
+   {
+    "q": 3.5,
+    "t": "to 4 cups all-purpose flour, spooned and leveled, plus more as needed"
+   },
+   {
+    "q": 2,
+    "t": "tbsp extra virgin olive oil, plus more for greasing and brushing"
+   },
+   {
+    "q": 1,
+    "t": "tsp salt"
+   },
+   {
+    "q": null,
+    "t": "Cornmeal, for dusting the pan"
+   },
+   {
+    "q": 2,
+    "t": "garlic cloves, minced (optional topping)"
+   },
+   {
+    "q": 1,
+    "t": "cup pizza sauce"
+   },
+   {
+    "q": 4,
+    "t": "cups shredded mozzarella (1 lb)"
+   },
+   {
+    "q": null,
+    "t": "Other toppings as you like"
+   }
+  ],
+  "steps": [
+   "Makes two 12-inch pizzas. Whisk the warm water, sugar and yeast in a stand mixer bowl (or a large bowl). Cover and let sit 5 minutes.",
+   "Add the flour, olive oil and salt. Beat on medium for 2 minutes, until the dough pulls away from the bowl.",
+   "Knead 5 minutes by machine or by hand on a lightly floured surface, adding flour a teaspoon at a time only if very sticky. It's ready when a poke springs back slowly.",
+   "Put the dough in a greased bowl, turn to coat, cover, and let rise 60 to 90 minutes until doubled.",
+   "Heat the oven to 475°F for 15 to 20 minutes (with a pizza stone, if using). Grease a baking sheet or pizza pan and dust with cornmeal.",
+   "Punch down the dough and divide in half (freeze one half if making only one pizza). Stretch each into a 12-inch circle about 1/2 inch thick, resting it 5 to 10 minutes if it keeps shrinking. Pinch up a rim.",
+   "Let the shaped dough rest a few minutes while you prep the toppings.",
+   "Press dents into the dough, brush with olive oil and sprinkle with garlic if using. Top each with 1/2 cup sauce, 2 cups mozzarella and other toppings.",
+   "Bake 13 to 15 minutes, until the crust is golden. Slice and serve."
+  ],
+  "nut": {
+   "cal": "",
+   "pro": "",
+   "carb": "",
+   "fat": ""
+  },
+  "storage": "Overnight option: after kneading, rise in the fridge 8 to 12 hours. Freeze dough balls (oiled, in a zip-top bag) up to 3 months; thaw in the fridge overnight, then rest on the counter 30 to 60 minutes before shaping.",
+  "ts": 1795922835120
+ },
+ {
   "id": "r1795369704144",
   "title": "Tofu Shawarma Salad",
   "servings": 3,

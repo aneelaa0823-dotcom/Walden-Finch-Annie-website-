@@ -24,7 +24,13 @@ export default async (req) => {
 
   if (req.method === "GET") {
     const data = await store().get("public");
-    return data ? json(data) : json({ error: "not published yet" }, 404);
+    if (!data) return json({ error: "not published yet" }, 404);
+    // The owner also gets her private week plan and shopping checkmarks.
+    if (req.headers.get("x-owner-key") && isOwner(req)) {
+      const priv = await store().get("owner-plan");
+      if (priv) return json(Object.assign(JSON.parse(data), JSON.parse(priv)));
+    }
+    return json(data);
   }
 
   if (!Netlify.env.get("OWNER_PASSWORD")) return json({ error: "owner password not set up" }, 503);
@@ -46,6 +52,9 @@ export default async (req) => {
       return json({ error: "bad data" }, 400);
     }
     await store().set("public", JSON.stringify({ R: d.R, rt: d.rt || {}, del: d.del || {}, at: Date.now() }));
+    if (Array.isArray(d.plan)) {
+      await store().set("owner-plan", JSON.stringify({ plan: d.plan, shop: d.shop || {}, ps: d.ps || {}, ss: d.ss || {} }));
+    }
     return json({ ok: true });
   }
 

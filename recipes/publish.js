@@ -3,7 +3,7 @@
 var OK_KEY="recipe-box-owner",owner=null,pubT=null,pubMsg="",pubBusy=false,pubOk=0;
 try{owner=localStorage.getItem(OK_KEY)}catch(e){}
 function setOwner(k){owner=k;try{if(k)localStorage.setItem(OK_KEY,k);else localStorage.removeItem(OK_KEY)}catch(e){}document.body.classList.toggle("visitor",!owner)}
-function pubDoc(){return JSON.stringify({R:S.R,rt:S.rt||{},del:S.del||{}})}
+function pubDoc(){return JSON.stringify({R:S.R,rt:S.rt||{},del:S.del||{},plan:S.plan||[],shop:S.shop||{},ps:S.ps||{},ss:S.ss||{}})}
 // Owner: send the current recipes to the site.
 function publish(){if(!owner)return;if(pubBusy){clearTimeout(pubT);pubT=setTimeout(publish,1500);return}
 if(hasData()&&Date.now()-offFail>=60000){offload();clearTimeout(pubT);pubT=setTimeout(publish,4000);return}
@@ -12,10 +12,10 @@ pubBusy=true;fetch("/api/recipes",{method:"PUT",headers:{"content-type":"applica
 .then(function(){pubBusy=false;if(view==="owner")draw()})}
 function schedulePub(){if(!owner)return;clearTimeout(pubT);pubT=setTimeout(publish,1200)}
 // Everyone: load the published recipes.
-function pull(){return fetch("/api/recipes?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){
+function pull(){return fetch("/api/recipes?t="+Date.now(),{cache:"no-store",headers:owner?{"x-owner-key":owner}:{}}).then(function(r){return r.ok?r.json():null}).then(function(d){
 if(!d||!Array.isArray(d.R)){if(owner)schedulePub();return}
-if(owner){var m=merge(S,{R:d.R,rt:d.rt||{},del:d.del||{},seen:[],plan:S.plan.slice(),shop:Object.assign({},S.shop),ps:Object.assign({},S.ps),ss:Object.assign({},S.ss)});
-if(canon(m)!==canon(S))apply(m);else if(JSON.stringify(S.R)!==JSON.stringify(d.R))schedulePub();return}
+if(owner){var hp=Array.isArray(d.plan),m=merge(S,{R:d.R,rt:d.rt||{},del:d.del||{},seen:[],plan:hp?d.plan:S.plan.slice(),shop:hp?(d.shop||{}):Object.assign({},S.shop),ps:hp?(d.ps||{}):Object.assign({},S.ps),ss:hp?(d.ss||{}):Object.assign({},S.ss)});
+if(canon(m)!==canon(S))apply(m);else if(JSON.stringify(S.R)!==JSON.stringify(d.R)||!hp||JSON.stringify(S.plan)!==JSON.stringify(d.plan)||JSON.stringify(S.shop||{})!==JSON.stringify(d.shop||{}))schedulePub();return}
 var R=d.R.slice(),del=d.del||{},at={};R.forEach(function(r,i){at[r.id]=i});
 SEED.forEach(function(r){if(del[r.id])return;var i=at[r.id];if(i===undefined){R.push(JSON.parse(JSON.stringify(r)));return}if(r.rev&&R[i].rev!==r.rev)R[i]=JSON.parse(JSON.stringify(r))});
 d={R:R,rt:d.rt,del:del};var ids={};d.R.forEach(function(r){ids[r.id]=1});
@@ -39,4 +39,5 @@ var apply0=apply;apply=function(m){apply0(m);schedulePub()};
 if((view==="new"||view==="edit")&&!owner)view="list";
 draw();pull();
 document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")pull()});
+setInterval(function(){if(owner&&document.visibilityState==="visible"&&!pubBusy&&view!=="new"&&view!=="edit")pull()},60000);
 })();
